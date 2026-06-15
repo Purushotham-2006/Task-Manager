@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "name": "Challa Purushotham",
+      "email": "chpurush5@gmail.com",
+      "passwordHash": "$2b$10$Sy56UKatsk5aIV6RdU/Lr.NJCs6liGqYpJYTZ6fOj831pmW/APkm.",
+      "id": "trjcpcnxtmqerky95",
+      "createdAt": "2026-06-15T05:20:04.457Z"
+    }
+  ],
+  "tasks": [
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "📝 Finalize CS-301 Midterm Lab Report",
+      "description": "Document thread scheduling algorithms, process synchronization graphs, memory block allocations, and measure runtime performance overhead on a local virtual machine. Prepare final PDF exports.",
+      "priority": "High",
+      "status": "In Progress",
+      "dueDate": "2026-06-16T06:30:00.000Z",
+      "id": "o6vowdxtbmqerl2rj",
+      "createdAt": "2026-06-15T05:20:10.303Z",
+      "updatedAt": "2026-06-15T05:20:10.303Z"
+    },
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "🧪 Biotechnology Lab Splicing Preparation",
+      "description": "Review lab manual procedures on CRISPR gene sequence splicing, sterilizing equipment protocols, and complete online pre-lab questionnaires describing biological vector targets.",
+      "priority": "High",
+      "status": "Pending",
+      "dueDate": "2026-06-15T12:30:00.000Z",
+      "id": "0b7uan06kmqerl2rq",
+      "createdAt": "2026-06-15T05:20:10.310Z",
+      "updatedAt": "2026-06-15T05:20:10.310Z"
+    },
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "📚 Calculus III Homework: Double Integrals",
+      "description": "Solve problem set 4 focused on polar coordinate conversions, volume projections under 3D surfaces, and density center of mass integrals. Compare steps with peer study group.",
+      "priority": "Medium",
+      "status": "Completed",
+      "dueDate": "2026-06-13T06:30:00.000Z",
+      "id": "q2nbnzsxnmqerl2rw",
+      "createdAt": "2026-06-15T05:20:10.316Z",
+      "updatedAt": "2026-06-15T05:20:10.316Z"
+    },
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "☕ Java Spring Boot Term Project Setup",
+      "description": "Configure relational database connectors, initialize user registration modules, implement secure JWT session authentication filters, and test basic CRUD API endpoints.",
+      "priority": "High",
+      "status": "Pending",
+      "dueDate": "2026-06-19T06:30:00.000Z",
+      "id": "mufczfe39mqerl2s2",
+      "createdAt": "2026-06-15T05:20:10.322Z",
+      "updatedAt": "2026-06-15T05:20:10.322Z"
+    },
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "🌍 Sociology Ch. 9 Core Reading & Notes",
+      "description": "Analyze chapters covering global urbanization, migratory patterns, and cultural demographic changes. Highlight 5 key case studies to discuss during the upcoming seminar lecture.",
+      "priority": "Low",
+      "status": "Pending",
+      "dueDate": "2026-06-20T06:30:00.000Z",
+      "id": "0s281j639mqerl2s8",
+      "createdAt": "2026-06-15T05:20:10.328Z",
+      "updatedAt": "2026-06-15T05:20:10.328Z"
+    },
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "💡 Design Thinking Interactive Wireframes",
+      "description": "Create low-fidelity wireframe screens in Figma mapping out the new campus Shuttle Booking application. Conduct user flow walkthroughs with three resident student testers.",
+      "priority": "Medium",
+      "status": "In Progress",
+      "dueDate": "2026-06-18T06:30:00.000Z",
+      "id": "hgcp1wbctmqerl2se",
+      "createdAt": "2026-06-15T05:20:10.334Z",
+      "updatedAt": "2026-06-15T05:20:10.334Z"
+    },
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "🎓 Revise Physics Mechanics Flashcards",
+      "description": "Perform comprehensive study of rotational dynamics, conservation of angular momentum, friction coefficients, and gravitational potential energy models. Re-test challenging quizzes.",
+      "priority": "Medium",
+      "status": "Completed",
+      "dueDate": "2026-06-14T06:30:00.000Z",
+      "id": "9n5bhehn3mqerl2si",
+      "createdAt": "2026-06-15T05:20:10.338Z",
+      "updatedAt": "2026-06-15T05:20:10.338Z"
+    },
+    {
+      "userId": "trjcpcnxtmqerky95",
+      "title": "💼 Submit Summer Internship Cover Letter",
+      "description": "Tailor introductory proposal highlights to the software engineering team, link the deployed full-stack portfolio dashboard, and request academic mentor references.",
+      "priority": "Medium",
+      "status": "Completed",
+      "dueDate": "2026-06-10T06:30:00.000Z",
+      "id": "k99i48angmqerl2sn",
+      "createdAt": "2026-06-15T05:20:10.343Z",
+      "updatedAt": "2026-06-15T05:20:10.343Z"
+    }
+  ]
+}

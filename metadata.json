@@ -1,0 +1,6 @@
+{
+  "name": "Task Manager",
+  "description": "A full-stack, real-time task management workspace featuring a responsive statistics dashboard, multi-criteria task sorting, priority filtering, and persistent account settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
